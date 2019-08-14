@@ -8,3 +8,11 @@ rs collect: #importTimestamp.
 rs collect: [ :e | FileLocator livingCantoneseResourceLibrary makeRelative: e file ].
 rs collect: [ :e | e file exists ] as: Set } flattened ]
 ```
+
+Changing Resource Type (a Hack!)
+```smalltalk
+me2 := RlHTML new.
+aResource class instVarNames do: [ :e |
+	me2 instVarNamed: e put: (aResource instVarNamed: e) ].
+aResource becomeForward: me2
+```
