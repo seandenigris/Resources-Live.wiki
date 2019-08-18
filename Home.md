@@ -1,1 +1,2 @@
-Welcome to the Resources-Live wiki!
+# Importing Files
+- Drag and drop a known file type into your image. Note that this opens a morph on each file. If you don't want that, e.g. when bulk importing, you can use the `RlResourceLibrary import: file` convenience message and friends.
